@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CODEX PROGRAMMING</title>
+    <link rel="icon" href="1759517602.png" type="image/png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Orbitron:wght@400;500;600;700;900&family=Rajdhani:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!--  CSS filename for Codex branding -->
+    <link href="codex-style.css" rel="stylesheet">
+</head>
+<body>
+    <canvas id="starfield"></canvas>
+
+    <nav id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="logo-container">
+                <img src="1759517602.png" alt="CODEX PROGRAMMING" class="logo-svg">
+                <span class="logo-text">CODEX PROGRAMMING</span>
+            </a>
+            
+            <div class="mobile-menu-toggle" id="mobile-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            
+            <div class="nav-menu" id="nav-menu">
+                <ul>
+                    <li><a href="#home">HOME</a></li>
+                    <li><a href="#courses">COURSES</a></li>
+                    <li><a href="#about">ABOUT</a></li>
+                    <li><a href="#contact">CONTACT</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="cosmic-title">CODEX PROGRAMMING</h1>
+            <p class="subtitle">A Step into innovation</p>
+        </div>
+        <a href="#courses" class="scroll-btn">
+            <div class="scroll-btn-inner">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M7 13l5 5 5-5M7 6l5 5 5-5"/>
+                </svg>
+            </div>
+        </a>
+        <!-- Animated circuit nodes -->
+        <div class="circuit-node"></div>
+        <div class="circuit-node"></div>
+        <div class="circuit-node"></div>
+    </section>
+
+    <section id="courses" class="fade-in">
+        <h2 class="section-title">OUR COURSES</h2>
+        <div class="about-section">
+            <div class="about-hero">
+                <h3>Explore Our Programming Courses</h3>
+                <p class="about-description">
+                    Choose from our specialized courses designed to build your skills in web and app development.
+                </p>
+            </div>
+
+            <div class="about-grid">
+                <div class="about-card">
+                    <span class="about-card-icon">💻</span>
+                    <h4>Frontend Development</h4>
+                    <p>HTML, CSS, Basic JavaScript, Bootstrap.<br><br><strong>3 MONTHS - 12 WEEKS<br>#100,000</strong></p>
+                </div>
+
+                <div class="about-card">
+                    <span class="about-card-icon">🖥️</span>
+                    <h4>Backend Development</h4>
+                    <p>PHP, MySQL, XAMPP, and more.<br><br><strong>2 MONTHS - 8 WEEKS<br>#120,000</strong></p>
+                </div>
+
+                <div class="about-card">
+                    <span class="about-card-icon">🛰️</span>
+                    <h4>Full Stack Development</h4>
+                    <p>Complete web development covering both frontend and backend.<br><br><strong>5 MONTHS - 20 WEEKS<br>#200,000</strong></p>
+                </div>
+
+                <div class="about-card">
+                    <span class="about-card-icon">🌌</span>
+                    <h4>App Development</h4>
+                    <p>Java, Python, Dart, Flutter, Basic C Language, Basic JavaScript.<br><br><strong>6 MONTHS - 24 WEEKS<br>#250,000</strong></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="fade-in">
+        <h2 class="section-title">ABOUT US</h2>
+        <div class="about-container">
+            <p>Codex programming is a startup online institution by a young female aspiring software engineer who is currently a certified programmer from the prestiguous ICTinSchoolNG.<br>She has developed websites for school's, businesses and for individuals as well as applications, games, calculators and many more.<br>Here at Codex programming our mission is to empower young teens understand and adapt to the new world were technology thrives as well as provide a concise yet comprehendable teaching technique for all to grasp.<br>It is also a fundamental part of our plan to bridge the gap between technology and innovation and also put an end to digital divide.</p>
+        </div>
+    </section>
+
+    <section id="contact" class="fade-in">
+        <h3 class="section-title">CONTACT US</h3><br>
+        <!--  form to submit to contact.php -->
+        <form class="contact-form" action="contact.php" method="POST">
+            <div class="form-group">
+                <input type="text" name="name" placeholder="Name" required>
+            </div>
+            <div class="form-group">
+                <input type="email" name="email" placeholder="Email" required>
+            </div>
+            <div class="form-group">
+                <textarea name="message" rows="5" placeholder="MESSAGE" required></textarea>
+            </div>
+            <button type="submit" class="launch-btn">SUBMIT</button>
+        </form>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>COURSES</h3>
+                <ul>
+                    <li><a href="#">FRONTEND DEVELOPMENT</a></li>
+                    <li><a href="#">BACKEND DEVELOPMENT</a></li>
+                    <li><a href="#">FULLSTACK DEVELOPMENT</a></li>
+                    <li><a href="#">APP DEVELOPMENT</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h3>PROGRAMS</h3>
+                <ul>
+                    <li><a href="#">HTML, CSS, JavaScript, BOOTSTRAP</a></li>
+                    <li><a href="#">PHP, MYSQL</a></li>
+                    <li><a href="#">HTML, CSS, JavaScript, BOOTSTRAP, PHP, MYSQL</a></li>
+                    <li><a href="#">JAVA, PYTHON, BASIC C LANGUAGE, DART/FLUTTER</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Networking</h3>
+                <p style="color: var(--star-silver); margin-bottom: 15px;">
+                    MESSAGE US ON WHATSAPP
+                </p>
+                <div class="social-links">
+                    <a href="https://wa.me/2349163165822" target="_blank" aria-label="WhatsApp">
+                        <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M20.52 3.48a11.8 11.8 0 0 0-16.68 0 11.8 11.8 0 0 0-3.48 8.34c0 2.07.54 4.05 1.56 5.82L2 22l4.4-1.44a11.8 11.8 0 0 0 5.82 1.56 11.8 11.8 0 0 0 8.34-3.48 11.8 11.8 0 0 0 0-16.68zm-8.34 15.3a9.3 9.3 0 0 1-5-1.44l-.36-.24-3 1 1-3-.24-.36a9.3 9.3 0 0 1-1.44-5 9.3 9.3 0 0 1 16.56-6.6 9.3 9.3 0 0 1-6.6 16.56zm5.1-6.3c-.18-.06-1.08-.54-1.26-.6-.18-.06-.3-.06-.42.06-.12.12-.48.6-.6.72-.12.12-.24.18-.42.06-.18-.06-.72-.24-1.38-.84-.51-.45-.84-1.02-.96-1.14-.12-.12-.06-.18 0-.24.06-.06.18-.18.3-.3.12-.12.18-.3.3-.48.12-.18.06-.36 0-.48-.06-.12-.42-1.02-.6-1.38-.18-.36-.36-.3-.48-.3-.12 0-.3 0-.48 0-.18 0-.48.06-.72.36-.24.3-.96.96-.96 2.34 0 1.38.98 2.7 1.12 2.88.12.18 1.92 2.94 4.68 4.14.66.3 1.17.48 1.56.6.66.18 1.26.15 1.74.09.54-.06 1.08-.44 1.23-.86.12-.36.12-.66.06-.72-.06-.06-.24-.12-.42-.18z"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2025 Ameerah - Developer. A step into innovation. Design: <a href="https://www.codexprogramming.com" target="_blank" rel="noopener nofollow">Codex Programming</a></p>
+        </div>
+    </footer>
+    <!-- JS filename for Codex branding -->
+    <script src="codex-script.js"></script>
+</body>
+</html>
